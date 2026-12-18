@@ -81,6 +81,13 @@ details p{margin-top:10px;color:var(--txt);font-size:.95rem}
 footer{padding:40px 20px 64px;text-align:center;color:var(--sub);font-size:.85rem}
 .foot-cta{margin-top:20px}
 .note{color:var(--sub);font-size:.85rem;margin-top:10px}
+
+.sticky-book{position:fixed;left:0;right:0;bottom:0;z-index:99;background:rgba(11,14,26,.92);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;gap:10px;justify-content:center}
+.sticky-book a{flex:1;max-width:320px;text-align:center;padding:12px 18px;border-radius:12px;font-weight:800;text-decoration:none;font-size:.95rem}
+.sticky-book .sk{background:#FEE500;color:#191600}
+.sticky-book .st{background:#2AABEE;color:#fff}
+body{padding-bottom:76px}
+@media(min-width:720px){.sticky-book a{max-width:280px}}
 @media(min-width:720px){h1{font-size:2.4rem}}
 </style>
 </head>
@@ -302,6 +309,11 @@ footer{padding:40px 20px 64px;text-align:center;color:var(--sub);font-size:.85re
     <a class="btn btn-kakao" href="http://qr.kakao.com/talk/5SsC_UYoEzjwfa5_zrsySRfTflE-" target="_blank" rel="noopener">카카오톡 예약 문의</a>
   </div>
 </footer>
+
+<div class="sticky-book" id="stickyBook">
+  <a class="sk" href="http://qr.kakao.com/talk/5SsC_UYoEzjwfa5_zrsySRfTflE-" target="_blank" rel="noopener">카카오톡 예약</a>
+  <a class="st" href="https://t.me/VILLAYOGI" target="_blank" rel="noopener">텔레그램 예약</a>
+</div>
 
 </body>
 </html>
